@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "5571999715589";
+const WHATSAPP_NUMBER = "558185795891";
 
 document.addEventListener('DOMContentLoaded', () => {
   initFaq();
