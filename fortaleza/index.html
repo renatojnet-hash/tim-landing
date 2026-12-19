@@ -16,8 +16,8 @@
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TIM Fibra em Fortaleza | Internet Ultrafibra a partir de R$99,99</title>
-  <meta name="description" content="Contrate TIM Ultrafibra em Fortaleza-CE. Planos a partir de R$99,99/mês no débito automático. Wi-Fi 6, instalação grátis e velocidade real de fibra óptica." />
+  <title>TIM Fibra residencial em Fortaleza | Consultar planos</title>
+  <meta name="description" content="Consulte cobertura, velocidades e condições de contratação de fibra residencial em Fortaleza. Verifique os planos disponíveis pelo CEP.">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
   <!-- Google Fonts -->
@@ -53,7 +53,7 @@
   "serviceType": "Internet Fibra Óptica"
 }
   </script>
-</head>
+<link rel="stylesheet" href="/ofertas.css"></head>
 
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -74,14 +74,14 @@
       <!-- Toggle Central -->
       <nav class="header__nav">
         <span class="nav-link active">Para Casa</span>
-        <a href="/empresas" class="nav-link">Para Empresa</a>
+        <a href="/empresas-fortaleza/" class="nav-link">Para Empresa</a>
       </nav>
 
       <!-- CTA -->
       <div class="header__actions">
         <a href="#planos" class="btn btn--highlight header__cta">Contratar</a>
         <!-- Mobile Menu Button -->
-        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <button class="mobile-menu-btn" aria-label="Abrir ou fechar menu" onclick="toggleMobileMenu()">
           <span></span>
           <span></span>
           <span></span>
@@ -95,11 +95,11 @@
     <div class="mobile-menu__content">
       <nav class="mobile-nav">
         <span class="mobile-nav-link active">Para Casa</span>
-        <a href="/empresas/salvador" class="mobile-nav-link">Para Empresa</a>
+        <a href="/empresas-fortaleza/" class="mobile-nav-link">Para Empresa</a>
         <hr class="mobile-divider">
         <a href="#planos" onclick="toggleMobileMenu()">Planos</a>
         <a href="#beneficios" onclick="toggleMobileMenu()">Benefícios</a>
-        <a href="#depoimentos" onclick="toggleMobileMenu()">Depoimentos</a>
+        <a href="/cobertura/">Cidades atendidas</a>
         <a href="#faq" onclick="toggleMobileMenu()">Dúvidas</a>
       </nav>
       <a href="#planos" class="btn btn--highlight full-width" onclick="toggleMobileMenu()">Contratar Agora</a>
@@ -113,15 +113,15 @@
         ============================================
         INSTRUÇÕES PARA EDIÇÃO DO BANNER:
         ============================================
-        
+
         TROCAR IMAGENS:
         - Desktop: Edite a URL em --hero-bg-desktop abaixo
         - Mobile: Edite a URL em --hero-bg-mobile abaixo
-        
+
         TROCAR TEXTOS:
         - Edite diretamente os textos dentro das tags abaixo
         - Não altere as classes CSS para manter o layout
-        
+
         ============================================
       -->
       <style>
@@ -309,157 +309,10 @@
       <div class="hero-banner__overlay"></div>
 
       <div class="container">
-        <div class="hero-banner__content">
-          <!-- BADGE - Edite o texto abaixo -->
-          <span class="hero-banner__badge">OFERTA EXCLUSIVA</span>
-
-          <!-- TÍTULO PRINCIPAL - Edite o texto abaixo -->
-          <h1 class="hero-banner__title">TIM Fibra Fortaleza</h1>
-
-          <!-- SUBTÍTULO - Edite o texto abaixo -->
-          <p class="hero-banner__subtitle">
-            Ultravelocidade real na sua casa
-          </p>
-
-          <!-- DESCRIÇÃO - Edite o texto abaixo -->
-          <p class="hero-banner__subtitle">
-            Conecte-se com o futuro. Fibra de verdade para jogar, trabalhar e assistir sem travar.
-          </p>
-
-          <!-- NOME DO PLANO - Edite o texto abaixo -->
-          <div class="hero-banner__plan">
-            <strong style="color: #00D6D6;">700 MEGA + Globoplay</strong>
-          </div>
-
-          <!-- PREÇOS - Edite os valores abaixo -->
-          <div class="hero-banner__price-box">
-            <span class="hero-banner__price-old">De R$ 159,99</span>
-            <div class="hero-banner__price-value">
-              <span class="currency">R$</span>
-              <span class="price">109,99</span>
-              <span class="period">/mês</span>
-            </div>
-            <p class="hero-banner__price-note">No Débito Automático</p>
-          </div>
-
-          <!-- BOTÃO CTA -->
-          <a href="#planos" class="btn btn--highlight btn--lg">Contratar</a>
-        </div>
-      </div>
-    </section>
+        <div class="hero-banner__content"><h1 class="hero-banner__title">TIM Fibra residencial em Fortaleza</h1><p class="hero-banner__subtitle">Consulte cobertura, velocidades e condições de contratação de fibra residencial em Fortaleza. Verifique os planos disponíveis pelo CEP.</p><a href="#planos" class="btn btn--highlight">Ver planos</a></div></div></section>
 
     <!-- PLANS SECTION -->
-    <section class="plans-section" id="planos">
-      <div class="container">
-        <div class="section-header">
-          <h2>Escolha o plano ideal para sua casa em Fortaleza</h2>
-          <p>Internet com ultravelocidade e estabilidade.</p>
-        </div>
-
-        <!-- LISTA CASA -->
-        <div id="lista-casa" class="plans-grid">
-          <!-- Card 1 -->
-          <div class="plan-card">
-            <div class="plan-card__header">
-              <h3>TIM Ultrafibra</h3>
-              <div class="plan-card__speed">400 MEGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 129,99</s>
-              <div>
-                <span class="currency">R$</span>99<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Wi-Fi 6 Incluso</li>
-              <li><i class="icon-check"></i> 400 Mega Download</li>
-              <li><i class="icon-check"></i> 200 Mega Upload</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width"
-              data-conversion="whatsapp"
-              onclick="openWhatsApp('400 Mega Casa', 'Casa')">Contratar</a>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="plan-card plan-card--featured">
-            <div class="plan-card__badge">OFERTA FOCO</div>
-            <div class="plan-card__header">
-              <h3>TIM Ultrafibra</h3>
-              <div class="plan-card__speed">700 MEGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 159,99</s>
-              <div>
-                <span class="currency">R$</span>109<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Wi-Fi 6 Incluso</li>
-              <li><i class="icon-check"></i> 700 Mega Download</li>
-              <li><i class="icon-check"></i> 350 Mega Upload</li>
-              <li><i class="icon-check"></i> <span class="streaming-globoplay">Globoplay Incluso</span></li>
-              <li><i class="icon-check"></i> Instalação Grátis</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width"
-              data-conversion="whatsapp"
-              onclick="openWhatsApp('700 Mega + Globoplay Casa', 'Casa')">Contratar</a>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="plan-card">
-            <div class="plan-card__header">
-              <h3>TIM Ultrafibra</h3>
-              <div class="plan-card__speed">1 GIGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 189,99</s>
-              <div>
-                <span class="currency">R$</span>129<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Wi-Fi 6 Incluso</li>
-              <li><i class="icon-check"></i> 1 Giga Download</li>
-              <li><i class="icon-check"></i> 500 Mega Upload</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width" data-conversion="whatsapp"
-              onclick="openWhatsApp('1 Giga Casa', 'Casa')">Contratar</a>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="plan-card">
-            <div class="plan-card__header">
-              <h3>TIM Ultrafibra</h3>
-              <div class="plan-card__speed">2 GIGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 419,99</s>
-              <div>
-                <span class="currency">R$</span>369<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> <strong>Wi-Fi 6E</strong> (Novo)</li>
-              <li><i class="icon-check"></i> 2 Giga Download</li>
-              <li><i class="icon-check"></i> 1 Giga Upload</li>
-              <li><i class="icon-check"></i> HBO Max Incluso</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width" data-conversion="whatsapp"
-              onclick="openWhatsApp('2 Giga Casa', 'Casa')">Contratar</a>
-          </div>
-        </div>
-
-      </div>
-      </div>
-    </section>
+    <section class="plans-section" id="planos"><div class="container"><div class="section-header"><h2>Planos de fibra residencial em Fortaleza</h2><p>A TIM lista Fortaleza entre as cidades com fibra. Informe o CEP e o número do imóvel para receber as velocidades e os preços disponíveis no seu endereço.</p></div><a class="btn btn--primary" data-conversion="whatsapp" href="https://wa.me/558185795891?text=Ol%C3%A1%21%20Quero%20consultar%20os%20planos%20dispon%C3%ADveis%20para%20casa%20em%20Fortaleza.">Consultar disponibilidade</a><p class="source-ref"><a href="https://www.tim.com.br/para-voce/internet/internet-para-casa/tim-casa-internet/consulta-disponibilidade">Cobertura oficial da TIM</a></p><a class="segment-link" href="https://timfibra.net.br/empresas-fortaleza/">Ver fibra empresarial em Fortaleza</a><nav class="service-links" aria-label="Mais serviços"><a href="/cobertura/">Cidades atendidas</a> · <a href="/ultracombo/">TIM Ultracombo para casa</a> · <a href="/empresas/celular/">TIM Black Empresa para CNPJ</a> · <a href="/empresas/fibra-e-celular/">Fibra e celular para empresas</a></nav></div></section>
 
     <!-- BENEFITS SECTION -->
     <section id="beneficios" class="benefits-section">
@@ -497,7 +350,7 @@
               </svg>
             </div>
             <h3>Wi-Fi 6</h3>
-            <p>Mais alcance e estabilidade para conectar todos os dispositivos.</p>
+            <p>Confira o modelo de modem incluído no plano escolhido.</p>
           </div>
           <div class="benefit-card">
             <div class="benefit-icon">
@@ -511,8 +364,8 @@
                 <rect width="20" height="12" x="2" y="6" rx="2" />
               </svg>
             </div>
-            <h3>Lag Zero</h3>
-            <p>A melhor conexão para jogos online e streaming em 4K.</p>
+            <h3>Jogos e streaming</h3>
+            <p>Confira a velocidade indicada para os aparelhos da sua casa.</p>
           </div>
           <div class="benefit-card">
             <div class="benefit-icon">
@@ -533,556 +386,7 @@
     </section>
 
     <!-- DEPOIMENTOS SECTION -->
-    <section id="depoimentos" class="testimonials-section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Quem usa TIM Ultrafibra em Fortaleza, recomenda.</h2>
-        </div>
 
-        <!-- B2C Testimonials (Casa) -->
-        <div id="reviews-casa" class="testimonials-grid">
-          <!-- Card 1 -->
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Lucas Silva" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Lucas Silva</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                </div>
-                <p>Meireles, Fortaleza – CE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Trabalho home office e a conexão não cai. Para reuniões e streaming, a TIM
-              mudou minha vida aqui no Meireles."</p>
-          </div>
-          <!-- Card 2 -->
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Fernanda Costa"
-                class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Fernanda Costa</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                </div>
-                <p>Aldeota, Fortaleza – CE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Melhor internet que já tive. Jogamos online aqui em casa sem lag nenhum.
-              Recomendo demais!"</p>
-          </div>
-          <!-- Card 3 -->
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Rafael Souza" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Rafael Souza</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                </div>
-                <p>Água Fria, Fortaleza – CE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Instalação rápida e sinal wi-fi pega na casa toda. Assisto filmes em 4K sem
-              travar."</p>
-          </div>
-          <!-- Card 4 -->
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Juliana Almeida"
-                class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Juliana Almeida</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                </div>
-                <p>Messejana, Fortaleza – CE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Depois que mudei pra TIM, acabaram os problemas de lentidão. Meus filhos
-              estudam online tranquilos."</p>
-          </div>
-          <!-- Card 5 -->
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/men/15.jpg" alt="Marcos Pereira" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Marcos Pereira</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                </div>
-                <p>Parangaba, Fortaleza – CE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Preço justo e velocidade real. Faço downloads pesados voando. TIM Fibra é top."
-            </p>
-          </div>
-          <!-- Card 6 -->
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Carla Santos" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Carla Santos</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                </div>
-                <p>Centro, Fortaleza – CE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"O suporte é ótimo, mas nem preciso usar muito. A estabilidade aqui no Centro é
-              impressionante."</p>
-          </div>
-        </div>
-      </div>
-      </div>
-
-      <!-- B2B Testimonials (Empresa) -->
-      <div id="reviews-empresa" class="testimonials-grid hidden">
-        <!-- Card 1 -->
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Marcos Oliveira" class="testimonial-avatar">
-            <div class="testimonial-info">
-              <h4>Marcos Oliveira</h4>
-              <div class="testimonial-stars">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-              </div>
-              <p>Dono de Cafeteria</p>
-            </div>
-          </div>
-          <p class="testimonial-text">"Oferecer Wi-Fi rápido para meus clientes é essencial. Com a TIM, o café está
-            sempre cheio e a conexão não cai."</p>
-        </div>
-        <!-- Card 2 -->
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <img src="https://randomuser.me/api/portraits/women/76.jpg" alt="Cláudia Santos" class="testimonial-avatar">
-            <div class="testimonial-info">
-              <h4>Cláudia Santos</h4>
-              <div class="testimonial-stars">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-              </div>
-              <p>Escritório de Contabilidade</p>
-            </div>
-          </div>
-          <p class="testimonial-text">"Enviamos arquivos pesados para a Receita Federal o dia todo. A velocidade de
-            upload otimizou nosso tempo em 100%."</p>
-        </div>
-        <!-- Card 3 -->
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Pedro H." class="testimonial-avatar">
-            <div class="testimonial-info">
-              <h4>Pedro H.</h4>
-              <div class="testimonial-stars">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-              </div>
-              <p>Start-up de Tecnologia</p>
-            </div>
-          </div>
-          <p class="testimonial-text">"Precisávamos de IP Fixo e estabilidade para nossos servidores locais. O suporte
-            empresarial da TIM é diferenciado."</p>
-        </div>
-        <!-- Card 4 -->
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Ana Paula" class="testimonial-avatar">
-            <div class="testimonial-info">
-              <h4>Ana Paula</h4>
-              <div class="testimonial-stars">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-              </div>
-              <p>Loja de Roupas/E-commerce</p>
-            </div>
-          </div>
-          <p class="testimonial-text">"Faço vendas por videochamada e gerencio o estoque na nuvem. A internet não pode
-            parar, e a TIM nunca me deixou na mão."</p>
-        </div>
-        <!-- Card 5 -->
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Dr. Roberto Mendes"
-              class="testimonial-avatar">
-            <div class="testimonial-info">
-              <h4>Dr. Roberto Mendes</h4>
-              <div class="testimonial-stars">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-              </div>
-              <p>Clínica Odontológica</p>
-            </div>
-          </div>
-          <p class="testimonial-text">"A agenda digital e o sistema de raio-x na nuvem dependem da internet. Com a
-            TIM, a clínica nunca para."</p>
-        </div>
-        <!-- Card 6 -->
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sofia Albuquerque"
-              class="testimonial-avatar">
-            <div class="testimonial-info">
-              <h4>Sofia Albuquerque</h4>
-              <div class="testimonial-stars">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                  stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon
-                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                  </polygon>
-                </svg>
-              </div>
-              <p>Estúdio de Arquitetura</p>
-            </div>
-          </div>
-          <p class="testimonial-text">"Renderizamos projetos em 3D e enviamos para clientes fora do país. A velocidade
-            de upload de 500 Mega é fundamental."</p>
-        </div>
-      </div>
-
-      </div>
-    </section>
 
     <!-- FAQ SECTION -->
     <section id="faq" class="faq-section">
@@ -1102,7 +406,7 @@
           <div class="faq-item">
             <button class="faq-question">A instalação é gratuita?</button>
             <div class="faq-answer">
-              <p>Sim, a instalação é gratuita para a maioria dos planos mediante fidelidade de 12 meses.</p>
+              <p>A condição depende do plano e do endereço. Consulte o valor de instalação e o prazo de permanência.</p>
             </div>
           </div>
           <div class="faq-item">
@@ -1126,7 +430,7 @@
     <section id="contato" class="footer-cta">
       <div class="container">
         <h2>Pronto para ter TIM Fibra em Fortaleza?</h2>
-        <p class="footer-cta__subtitle">A instalação é rápida e você já sai navegando na ultravelocidade ainda hoje.</p>
+        <p class="footer-cta__subtitle">Consulte a disponibilidade e as datas de instalação para seu endereço.</p>
         <a href="#planos" class="btn btn--primary">Contratar Agora</a>
       </div>
     </section>
@@ -1146,7 +450,7 @@
 
       <div class="footer__legal">
         <p>&copy; 2024 TIM Ultrafibra. Todos os direitos reservados.</p>
-        <p>Ofertas válidas até 01/02/2026. Sujeitas a análise de crédito e viabilidade técnica. Consulte o regulamento.</p>
+        <p>A disponibilidade e as condições comerciais são confirmadas na consulta por endereço.</p>
       </div>
     </div>
   </footer>
@@ -1272,10 +576,7 @@
     </style>
 
     <!-- Badge com contador online -->
-    <div class="whatsapp-floating__badge">
-      <span class="whatsapp-floating__dot"></span>
-      <span><span id="online-counter">127</span> pessoas online</span>
-    </div>
+
 
     <!-- Botão WhatsApp -->
     <a href="#" class="whatsapp-floating__btn" id="whatsappBtn" data-conversion="whatsapp"
@@ -1288,35 +589,7 @@
     </a>
   </div>
 
-  <script>
-    const faixas = [
-      { inicio: 7,  fim: 8,  min: 4,  max: 7  },
-      { inicio: 8,  fim: 10, min: 18, max: 26 },
-      { inicio: 10, fim: 12, min: 22, max: 32 },
-      { inicio: 12, fim: 14, min: 20, max: 29 },
-      { inicio: 14, fim: 18, min: 18, max: 27 },
-      { inicio: 18, fim: 20, min: 15, max: 23 },
-      { inicio: 20, fim: 23, min: 10, max: 16 },
-      { inicio: 23, fim: 7,  min: 3,  max: 6  },
-    ];
-    function getPessoasOnline() {
-      var agora = new Date();
-      var hora = (agora.getUTCHours() - 3 + 24) % 24;
-      var faixa = faixas.find(function(f) {
-        return f.inicio < f.fim
-          ? hora >= f.inicio && hora < f.fim
-          : hora >= f.inicio || hora < f.fim;
-      });
-      return Math.floor(Math.random() * (faixa.max - faixa.min + 1)) + faixa.min;
-    }
-    document.addEventListener('DOMContentLoaded', function() {
-      var el = document.getElementById('online-counter');
-      if (el) {
-        el.textContent = getPessoasOnline();
-        setInterval(function() { el.textContent = getPessoasOnline(); }, 240000);
-      }
-    });
-  </script>
+
 
   <script src="/lp-tim.min.js"></script>
 </body>

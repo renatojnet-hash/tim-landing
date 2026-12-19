@@ -1,0 +1,21 @@
+.service-content{max-width:62rem;margin:auto;padding:clamp(24px,5vw,72px) 20px;color:#102745}
+.service-content h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:1rem 0}
+.service-content h2{font-size:1.45rem;margin:1.8rem 0 .45rem}
+.service-content p{max-width:70ch;line-height:1.65}
+.service-content .btn{margin:1rem 0}
+.service-links{padding:1rem 0;line-height:2}
+.service-links a,.source-ref a,.service-content a:not(.btn){text-decoration:underline;color:#00569b}
+.plan-card{padding-bottom:1rem}
+.plan-card__note{line-height:1.5}
+
+.plans-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,270px),1fr)); }
+.plan-card__header { margin-bottom: .35rem; }
+.plan-card .offer-detail { text-align:center; margin:0 0 1rem; }
+.plan-card .offer-pay { margin:auto 0 .8rem; text-align:center; font-size:.9rem; }
+.plan-card .btn { text-align:center; }
+.offer-month { font-size:.9rem; font-weight:400; }
+.source-ref { margin-top:1rem; }
+.service-content ul { padding-left:1.5rem; line-height:1.9; }
+.service-links a { display:inline-block; }
+.service-content img { max-width:100%; height:auto; }
+.segment-link { display:block; margin:1rem 0; text-decoration:underline; }

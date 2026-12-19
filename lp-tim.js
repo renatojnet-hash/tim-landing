@@ -2,7 +2,6 @@ const WHATSAPP_NUMBER = "558185795891";
 
 document.addEventListener('DOMContentLoaded', () => {
   initFaq();
-  initWhatsAppCounter();
 });
 
 function initFaq() {
@@ -31,27 +30,6 @@ function initFaq() {
 function toggleMobileMenu() {
   const menu = document.getElementById('mobileMenu');
   menu.classList.toggle('active');
-}
-
-function initWhatsAppCounter() {
-  const counterElement = document.getElementById('online-counter');
-  if (!counterElement) return;
-
-  const now = new Date();
-  const hour = now.getHours();
-  // 08-18h: 100-150 / fora: 15-40
-  let min, max;
-
-  if (hour >= 8 && hour < 18) {
-    min = 100;
-    max = 150;
-  } else {
-    min = 15;
-    max = 40;
-  }
-
-  const randomCount = Math.floor(Math.random() * (max - min + 1)) + min;
-  counterElement.innerText = randomCount;
 }
 
 function openWhatsApp(planName, segment) {

@@ -16,9 +16,8 @@
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TIM Fibra Empresas em Petrolina | Internet para CNPJ</title>
-  <meta name="description"
-    content="TIM Ultrafibra para empresas em Petrolina. 1 GIGA a R$119,99/mês no débito automático. Upload turbo, Wi-Fi 6 e prioridade de tráfego para o seu negócio." />
+  <title>TIM Fibra para empresas em Petrolina | Consultar planos</title>
+  <meta name="description" content="Consulte cobertura, velocidades e condições de contratação de fibra empresarial em Petrolina. Verifique os planos disponíveis pelo CEP.">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <link rel="canonical" href="https://timfibra.net.br/empresas-petrolina/" />
   <script type="application/ld+json">
@@ -53,7 +52,7 @@
       display: none !important;
     }
   </style>
-</head>
+<link rel="stylesheet" href="/ofertas.css"></head>
 
 <body class="business-theme">
   <!-- Google Tag Manager (noscript) -->
@@ -73,7 +72,7 @@
       </nav>
       <div class="header__actions">
         <a href="#planos" class="btn btn--highlight header__cta">Contratar</a>
-        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <button class="mobile-menu-btn" aria-label="Abrir ou fechar menu" onclick="toggleMobileMenu()">
           <span></span>
           <span></span>
           <span></span>
@@ -91,7 +90,7 @@
         <hr class="mobile-divider">
         <a href="#planos" onclick="toggleMobileMenu()">Planos</a>
         <a href="#beneficios" onclick="toggleMobileMenu()">Benefícios</a>
-        <a href="#depoimentos" onclick="toggleMobileMenu()">Depoimentos</a>
+        <a href="/cobertura/">Cidades atendidas</a>
         <a href="#faq" onclick="toggleMobileMenu()">Dúvidas</a>
       </nav>
       <a href="#planos" class="btn btn--highlight full-width" onclick="toggleMobileMenu()">Contratar Agora</a>
@@ -103,8 +102,8 @@
     <section class="hero-banner" id="hero">
       <style>
         .hero-banner {
-          --hero-bg-desktop: url('/hero-empresa-tim-web.png');
-          --hero-bg-mobile: url('/hero-empresa-mobile-m.png');
+          --hero-bg-desktop: url('/hero-empresa-tim-web.webp');
+          --hero-bg-mobile: url('/hero-empresa-mobile-m.webp');
           position: relative; width: 100%; min-height: 550px;
           background: var(--hero-bg-desktop),
             linear-gradient(135deg, #000000 0%, #001030 50%, #00164F 100%);
@@ -185,133 +184,12 @@
       <div class="hero-banner__overlay"></div>
 
       <div class="container">
-        <div class="hero-banner__content">
-          <span class="hero-banner__badge">TIM EMPRESAS</span>
-          <h1 class="hero-banner__title">TIM Ultrafibra Empresas em Petrolina</h1>
-          <p class="hero-banner__subtitle">
-            Conecte-se com o futuro. Estabilidade, IP Fixo e performance para sua empresa crescer.
-          </p>
-          <div class="hero-banner__plan">
-            <strong style="color: #00D6D6;">1 GIGA</strong>
-          </div>
-          <div class="hero-banner__price-box">
-            <span class="hero-banner__price-old">De R$ 149,99</span>
-            <div class="hero-banner__price-value">
-              <span class="currency">R$</span>
-              <span class="price">119,99</span>
-              <span class="period">/mês</span>
-            </div>
-            <p class="hero-banner__price-note">No Débito Automático</p>
-          </div>
-          <a href="#planos" class="btn btn--highlight btn--lg">Contratar</a>
-        </div>
-      </div>
-    </section>
+        <div class="hero-banner__content"><h1 class="hero-banner__title">TIM Fibra para empresas em Petrolina</h1><p class="hero-banner__subtitle">Consulte cobertura, velocidades e condições de contratação de fibra empresarial em Petrolina. Verifique os planos disponíveis pelo CEP.</p><a href="#planos" class="btn btn--highlight">Ver planos</a></div></div></section>
 
     <!-- PLANS SECTION -->
-    <section class="plans-section" id="planos">
-      <div class="container">
-        <div class="section-header">
-          <h2>Planos empresariais para Petrolina</h2>
-          <p>Internet com ultravelocidade e estabilidade para o seu negócio.</p>
-        </div>
-
-        <div id="lista-empresa" class="plans-grid">
-          <!-- Card 1 — 700 MEGA -->
-          <div class="plan-card b2b-card">
-            <div class="plan-card__header">
-              <h3>TIM Empresas</h3>
-              <div class="plan-card__speed">700 MEGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 149,99</s>
-              <div>
-                <span class="currency">R$</span>119<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Wi-Fi 6 Incluso</li>
-              <li><i class="icon-check"></i> Apps de Conteúdo</li>
-              <li><i class="icon-check"></i> IP Dinâmico</li>
-              <li><i class="icon-check"></i> Suporte Digital</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width"
-              onclick="openWhatsApp('700 Mega Empresa', 'Empresa')">Contratar</a>
-          </div>
-
-          <!-- Card 2 — 1 GIGA (DESTAQUE) -->
-          <div class="plan-card b2b-card plan-card--featured">
-            <div class="plan-card__badge">DESTAQUE</div>
-            <div class="plan-card__header">
-              <h3>TIM Empresas</h3>
-              <div class="plan-card__speed">1 GIGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 149,99</s>
-              <div>
-                <span class="currency">R$</span>119<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Wi-Fi 6 Incluso</li>
-              <li><i class="icon-check"></i> Upload Turbo</li>
-              <li><i class="icon-check"></i> IP Fixo (Opcional)</li>
-              <li><i class="icon-check"></i> Prioridade de Tráfego</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width"
-              onclick="openWhatsApp('1 Giga Empresa', 'Empresa')">Contratar</a>
-          </div>
-
-          <!-- Card 3 — 2 GIGA -->
-          <div class="plan-card b2b-card">
-            <div class="plan-card__header">
-              <h3>TIM Empresas</h3>
-              <div class="plan-card__speed">2 GIGA</div>
-            </div>
-            <div class="plan-card__price">
-              <s>R$ 419,99</s>
-              <div>
-                <span class="currency">R$</span>369<span class="cents">,99</span>
-                <span class="period">/mês</span>
-              </div>
-            </div>
-            <span class="plan-card__note">No Débito Automático</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Wi-Fi 6E Incluso</li>
-              <li><i class="icon-check"></i> Ultra Performance</li>
-              <li><i class="icon-check"></i> Suporte Premium</li>
-              <li><i class="icon-check"></i> Soluções Digitais</li>
-            </ul>
-            <a href="#" class="btn btn--primary full-width"
-              onclick="openWhatsApp('2 Giga Empresa', 'Empresa')">Contratar</a>
-          </div>
-
-          <!-- Card 4 — Móvel Empresas TIM BLACK -->
-          <div class="plan-card telefonia-card">
-            <div class="plan-card__header">
-              <h3>Móvel Empresas</h3>
-              <div class="plan-card__speed" style="font-size: 1.5rem;">TIM BLACK</div>
-            </div>
-            <div class="plan-card__price">
-              <div style="font-size: 1.5rem; margin-top: 10px;">Consulte</div>
-            </div>
-            <span class="plan-card__note">Planos Personalizados</span>
-            <ul class="plan-card__benefits">
-              <li><i class="icon-check"></i> Ligações Ilimitadas</li>
-              <li><i class="icon-check"></i> Muito mais internet</li>
-              <li><i class="icon-check"></i> Roaming Internacional</li>
-              <li><i class="icon-check"></i> Gestão de Linhas</li>
-            </ul>
-            <a href="#" class="btn btn--outline full-width"
-              onclick="openWhatsApp('Móvel Empresas TIM BLACK', 'Empresa')">Solicitar Proposta</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="plans-section" id="planos"><div class="container"><div class="section-header"><h2>Fibra empresarial em Petrolina</h2><p>Valores de referência no débito automático. Confirme a disponibilidade pelo CEP, a duração do desconto e a mensalidade após a promoção.</p></div><div class="plans-grid"><article class="plan-card"><div class="plan-card__header"><h3 class="plan-card__speed">500 Mega</h3></div><p class="offer-detail">Modem Wi-Fi</p><p class="plan-card__price">R$ 89,99<span class="offer-month">por mês</span></p><p class="offer-pay">No débito automático</p><a class="btn btn--primary" data-conversion="whatsapp" href="https://wa.me/558185795891?text=Ol%C3%A1%21%20Quero%20consultar%20500%20Mega%20%28Modem%20Wi-Fi%29%2C%20anunciado%20por%20R%24%2089%2C99%2Fm%C3%AAs%2C%20para%20empresa%20em%20Petrolina.">Consultar disponibilidade</a></article>
+<article class="plan-card"><div class="plan-card__header"><h3 class="plan-card__speed">1 Giga</h3></div><p class="offer-detail">Modem Wi-Fi 6</p><p class="plan-card__price">R$ 99,99<span class="offer-month">por mês</span></p><p class="offer-pay">No débito automático</p><a class="btn btn--primary" data-conversion="whatsapp" href="https://wa.me/558185795891?text=Ol%C3%A1%21%20Quero%20consultar%201%20Giga%20%28Modem%20Wi-Fi%206%29%2C%20anunciado%20por%20R%24%2099%2C99%2Fm%C3%AAs%2C%20para%20empresa%20em%20Petrolina.">Consultar disponibilidade</a></article>
+<article class="plan-card"><div class="plan-card__header"><h3 class="plan-card__speed">600 Mega</h3></div><p class="offer-detail">Modem Wi-Fi</p><p class="plan-card__price">R$ 109,99<span class="offer-month">por mês</span></p><p class="offer-pay">No débito automático</p><a class="btn btn--primary" data-conversion="whatsapp" href="https://wa.me/558185795891?text=Ol%C3%A1%21%20Quero%20consultar%20600%20Mega%20%28Modem%20Wi-Fi%29%2C%20anunciado%20por%20R%24%20109%2C99%2Fm%C3%AAs%2C%20para%20empresa%20em%20Petrolina.">Consultar disponibilidade</a></article></div><p class="source-ref"><a href="https://www.tim.com.br/pe/para-empresas/pequenas-e-medias-empresas/tim-ultrafibra">Vitrine empresarial da TIM em PE</a></p><a class="segment-link" href="https://timfibra.net.br/petrolina/">Ver fibra residencial em Petrolina</a><nav class="service-links" aria-label="Mais serviços"><a href="/cobertura/">Cidades atendidas</a> · <a href="/ultracombo/">TIM Ultracombo para casa</a> · <a href="/empresas/celular/">TIM Black Empresa para CNPJ</a> · <a href="/empresas/fibra-e-celular/">Fibra e celular para empresas</a></nav></div></section>
 
     <!-- BENEFITS SECTION -->
     <section id="beneficios" class="benefits-section">
@@ -355,8 +233,8 @@
                 <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
               </svg>
             </div>
-            <h3>Suporte Premium</h3>
-            <p>Atendimento prioritário para manter seu negócio sempre conectado.</p>
+            <h3>Suporte empresarial</h3>
+            <p>Consulte os canais e prazos de suporte da proposta.</p>
           </div>
           <div class="benefit-card">
             <div class="benefit-icon">
@@ -368,151 +246,14 @@
               </svg>
             </div>
             <h3>IP Fixo</h3>
-            <p>Acesso remoto, servidores e câmeras com endereço IP dedicado.</p>
+            <p>Consulte a disponibilidade e o preço do IP fixo para sua unidade.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- DEPOIMENTOS SECTION -->
-    <section id="depoimentos" class="testimonials-section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Empresas que crescem com a TIM Ultrafibra em Petrolina.</h2>
-        </div>
-        <div id="reviews-empresa" class="testimonials-grid">
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Gilberto Ramos" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Gilberto Ramos</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  
-                </div>
-                <p>Exportadora de Frutas, Centro, Petrolina – PE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Comunicação internacional e rastreamento de carga. TIM entrega."</p>
-          </div>
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/women/76.jpg" alt="Flávia Nascimento" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Flávia Nascimento</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  
-                </div>
-                <p>Clínica Médica, Areia Branca, Petrolina – PE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"Telemedicina e prontuário digital exigem estabilidade. Perfeita."</p>
-          </div>
-          <div class="testimonial-card">
-            <div class="testimonial-header">
-              <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Nayara Ribeiro" class="testimonial-avatar">
-              <div class="testimonial-info">
-                <h4>Nayara Ribeiro</h4>
-                <div class="testimonial-stars">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#FFD700"
-                    stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon
-                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                    </polygon>
-                  </svg>
-                  
-                </div>
-                <p>Loja de Roupas, São José, Petrolina – PE</p>
-              </div>
-            </div>
-            <p class="testimonial-text">"E-commerce e Instagram Shop o dia todo. Sem quedas."</p>
-          </div>
-        </div>
-      </div>
-    </section>
+
 
     <!-- FAQ SECTION -->
     <section id="faq" class="faq-section">
@@ -524,7 +265,7 @@
           <div class="faq-item">
             <button class="faq-question">Qual a diferença do plano empresarial para o residencial?</button>
             <div class="faq-answer">
-              <p>Os planos empresariais oferecem prioridade de tráfego, opção de IP Fixo, upload turbo e suporte premium dedicado para manter seu negócio sempre conectado.</p>
+              <p>Na proposta para CNPJ, confira upload, atendimento e disponibilidade de IP fixo para a sua unidade.</p>
             </div>
           </div>
           <div class="faq-item">
@@ -536,13 +277,13 @@
           <div class="faq-item">
             <button class="faq-question">A instalação é gratuita?</button>
             <div class="faq-answer">
-              <p>Sim, a instalação é gratuita para todos os planos empresariais mediante fidelidade de 12 meses.</p>
+              <p>Confira na proposta para seu CNPJ a taxa de instalação e o prazo de permanência.</p>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">O IP Fixo está incluso?</button>
             <div class="faq-answer">
-              <p>O IP Fixo é opcional e pode ser adicionado aos planos 1 GIGA e 2 GIGA. Consulte valores com nosso consultor.</p>
+              <p>O atendimento confirma a disponibilidade e o valor do IP fixo para seu endereço e tipo de contratação.</p>
             </div>
           </div>
         </div>
@@ -553,7 +294,7 @@
     <section id="contato" class="footer-cta">
       <div class="container">
         <h2>Leve a TIM Ultrafibra para sua empresa em Petrolina</h2>
-        <p class="footer-cta__subtitle">Instalação rápida e seu negócio conectado na ultravelocidade ainda hoje.</p>
+        <p class="footer-cta__subtitle">Consulte a disponibilidade e a data de instalação para sua unidade.</p>
         <a href="#planos" class="btn btn--primary">Contratar Agora</a>
       </div>
     </section>
@@ -571,7 +312,7 @@
       </div>
       <div class="footer__legal">
         <p>&copy; 2025 TIM Ultrafibra. Todos os direitos reservados.</p>
-        <p>Ofertas válidas até 31/03/2026. Preços no débito automático (DACC). Fidelidade de 12 meses. Sujeito a análise de crédito e viabilidade técnica.</p>
+        <p>A disponibilidade e as condições comerciais são confirmadas na consulta por endereço.</p>
       </div>
     </div>
   </footer>
@@ -626,10 +367,7 @@
         .whatsapp-floating__text { display: none; }
       }
     </style>
-    <div class="whatsapp-floating__badge">
-      <span class="whatsapp-floating__dot"></span>
-      <span><span id="online-counter">127</span> pessoas online</span>
-    </div>
+
     <a href="#" class="whatsapp-floating__btn" id="whatsappBtn" onclick="openWhatsApp('Geral Empresa', 'Widget')">
       <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
@@ -638,35 +376,7 @@
     </a>
   </div>
 
-  <script>
-    const faixas = [
-      { inicio: 7,  fim: 8,  min: 4,  max: 7  },
-      { inicio: 8,  fim: 10, min: 18, max: 26 },
-      { inicio: 10, fim: 12, min: 22, max: 32 },
-      { inicio: 12, fim: 14, min: 20, max: 29 },
-      { inicio: 14, fim: 18, min: 18, max: 27 },
-      { inicio: 18, fim: 20, min: 15, max: 23 },
-      { inicio: 20, fim: 23, min: 10, max: 16 },
-      { inicio: 23, fim: 7,  min: 3,  max: 6  },
-    ];
-    function getPessoasOnline() {
-      var agora = new Date();
-      var hora = (agora.getUTCHours() - 3 + 24) % 24;
-      var faixa = faixas.find(function(f) {
-        return f.inicio < f.fim
-          ? hora >= f.inicio && hora < f.fim
-          : hora >= f.inicio || hora < f.fim;
-      });
-      return Math.floor(Math.random() * (faixa.max - faixa.min + 1)) + faixa.min;
-    }
-    document.addEventListener('DOMContentLoaded', function() {
-      var el = document.getElementById('online-counter');
-      if (el) {
-        el.textContent = getPessoasOnline();
-        setInterval(function() { el.textContent = getPessoasOnline(); }, 240000);
-      }
-    });
-  </script>
+
 
   <script src="/lp-tim.min.js"></script>
 </body>
