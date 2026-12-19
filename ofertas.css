@@ -5,14 +5,19 @@
 .service-content .btn{margin:1rem 0}
 .service-links{padding:1rem 0;line-height:2}
 .service-links a,.source-ref a,.service-content a:not(.btn){text-decoration:underline;color:#00569b}
-.plan-card{padding-bottom:1rem}
+.plan-card{padding:28px 22px 24px}
 .plan-card__note{line-height:1.5}
 
 .plans-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,270px),1fr)); }
-.plan-card__header { margin-bottom: .35rem; }
-.plan-card .offer-detail { text-align:center; margin:0 0 1rem; }
-.plan-card .offer-pay { margin:auto 0 .8rem; text-align:center; font-size:.9rem; }
-.plan-card .btn { text-align:center; }
+.plan-card__header { margin-bottom: 1rem; }
+.plan-card__product { margin:0 0 .35rem; font-size:.9rem; font-weight:600; }
+.plan-card .offer-pay { margin:0 0 1rem; text-align:center; font-size:.9rem; }
+.plan-card .plan-card__benefits { border-top:1px solid #dce2ed; padding:1rem 0 0; margin:0 0 1.4rem; }
+.plan-card .plan-card__benefits li:last-child { margin-bottom:0; }
+.plan-card .btn { margin-top:auto; width:100%; text-align:center; white-space:nowrap; }
+@media (min-width:1000px) {
+  .plans-grid:has(> :nth-child(6)) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
 .offer-month { font-size:.9rem; font-weight:400; }
 .source-ref { margin-top:1rem; }
 .service-content ul { padding-left:1.5rem; line-height:1.9; }
